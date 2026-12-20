@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Конвертер валют</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="icon"  type="image/png" href="C:\Users\Admin\Desktop\settings-line-black-icon-png_309141.jpg">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="card">
+
+    <h1 class="title">Конвертер валют</h1>
+    <p class="subtitle">Введите сумму и выберите валюты</p>
+
+    <div class="field">
+      <div class="field-label">У меня есть</div>
+      <div class="field-row">
+        <input id="amount" class="amount" type="text" inputmode="decimal" placeholder="0" value="100" aria-label="Сумма">
+        <select id="from" class="select" aria-label="Из валюты"></select>
+      </div>
+    </div>
+
+    <div class="swap-wrap">
+      <button id="swap" class="swap" type="button" aria-label="Поменять валюты местами">⇅</button>
+    </div>
+
+    <div class="field">
+      <div class="field-label">Я получу</div>
+      <div class="field-row">
+        <input id="result" class="amount" type="text" readonly placeholder="0" aria-label="Результат">
+        <select id="to" class="select" aria-label="В валюту"></select>
+      </div>
+    </div>
+
+    <p id="rate" class="rate"></p>
+    <p id="status" class="status"></p>
+
+    <section class="more">
+      <h2 class="more-title">Та же сумма в других валютах</h2>
+      <div id="more"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
